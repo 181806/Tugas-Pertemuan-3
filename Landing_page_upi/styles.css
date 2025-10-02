@@ -1,0 +1,75 @@
+body{
+    margin: 0;
+    justify-content: space-between;
+}
+
+.navbar-container{
+    display: flex;
+    background-color: rgb(fff);
+    padding: 10px 100px;
+    justify-content: space-between;
+    align-items: center;
+}
+/* panggil ul dalam class navlist */
+.nav-list ul{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.brand-logo img{
+    height: 60px;
+}
+.nav-list ul li a {
+    text-decoration: none;
+    color: black;
+    font-size: 22px;
+}
+.content{
+    display: flex;
+    padding: 0 100px;
+    gap: 50px;
+    align-items: center;
+    margin-top: 60px;
+    font-size: 17px
+}
+.content-image img{
+    height: 300px;
+    margin: 10px;
+}
+.title{
+    font-size: 70px;
+}
+#more-info-btn{
+    color: white;
+    background-color: red;
+    padding: 10px;
+    border-radius: 20px;
+    border: 0px;
+}
+aside{
+    position: fixed;
+    right: 0px;
+    top: 50%;
+    background-color: red;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    padding-left: 3px;
+}
+.social-media ul{
+    list-style: none;
+    padding-left: 0%;
+}
+.social-media li{
+    margin: 0;
+}
+.social-media a{
+    height: 30px;
+    width: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: white;
+
+}
